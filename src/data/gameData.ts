@@ -175,12 +175,12 @@ export const initialCategories: Category[] = [
     id: 12,
     name: "ولا كلمة",
     questions: [
-      { id: 1, value: 200, text: "ماهي الكلمة التي تعني لا شيء ؟", answer: "لا شيء", used: false },
-      { id: 2, value: 200, text: "ماهي الكلمة التي تعني عدم وجود شيء ؟", answer: "عدم وجود", used: false },
-      { id: 3, value: 400, text: "ماهي الكلمة التي تعني الفراغ ؟", answer: "فراغ", used: false },
-      { id: 4, value: 400, text: "ماهي الكلمة التي تعني العدم ؟", answer: "عدم", used: false },
-      { id: 5, value: 600, text: "ماهي الكلمة التي تعني اللاشيء ؟", answer: "لا شيء", used: false },
-      { id: 6, value: 600, text: "ماهي الكلمة التي تعني الخواء ؟", answer: "خواء", used: false },
+      { id: 1, value: 200, text: "مدة السؤال 50 ث", answer: "شوكة", used: false },
+      { id: 2, value: 200, text: "مدة السؤال 50 ث", answer: "فلم سبايدر مان ", used: false },
+      { id: 3, value: 400, text: "مدة السؤال 45 ث", answer:"كلٍ يرى الناس بعين طبعه ", used: false },
+      { id: 4, value: 400, text: "مدة السؤال 45 ث", answer: "الي مايعرف الصقر. يشويه ", used: false },
+      { id: 5, value: 600, text: "مدة السؤال 40 ث ", answer: "منجنيق", used: false },
+      { id: 6, value: 600, text: "مدة السؤال 40 ث ", answer: "زعفران", used: false },
 
     ],
   },
