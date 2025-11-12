@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🎨 Professional Soft Palette - مطابق للصورة الأخيرة */
+@layer base {
+  :root {
+    /* الخلفية العامة */
+    --background: 0 0% 100%;          /* أبيض نقي لإزالة الإطار البيج */
+    --foreground: 210 18% 26%;        /* #36454F - رمادي مزرق */
+
+    /* عناصر البطاقات */
+    --card: 0 0% 100%;
+    --card-foreground: 210 18% 26%;
+
+    /* القوائم المنبثقة */
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 18% 26%;
+
+    /* الأساسي والثانوي */
+    --primary: 28 90% 50%;            /* #F2880E - برتقالي */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 194 77% 86%;         /* #C0F1F7 - أزرق فاتح */
+    --secondary-foreground: 210 18% 26%;
+
+    /* الألوان الهادئة */
+    --muted: 210 40% 92%;             /* #DDEEEF */
+    --muted-foreground: 210 18% 35%;
+
+    /* لون الإبراز */
+    --accent: 28 90% 50%;             /* نفس البرتقالي */
+    --accent-foreground: 0 0% 0%;
+
+    /* لون التحذير / التدمير */
+    --destructive: 0 72% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* حدود وعناصر الإدخال */
+    --border: 210 16% 86%;
+    --input: 210 16% 86%;
+    --ring: 28 90% 50%;
+
+    /* حواف وأركان */
+    --radius: 0.75rem;
+
+    /* ألوان الفرق */
+    --team1: 210 18% 26%;               /* #357738 - أخضر داكن */
+    --team2: 210 18% 26%;             /* #36454F - رمادي مزرق */
+
+    /* التدرجات والظلال */
+    --gradient-primary: linear-gradient(150deg, hsl(0 0% 100%), hsl(194 77% 86%)); /* أبيض → أزرق فاتح */
+    --gradient-accent: linear-gradient(145deg, hsl(28 90% 50%), hsl(136 38% 33%)); /* برتقالي → أخضر */
+    --shadow-glow: 0 0 35px hsl(28 90% 50% / 0.18);
+    --shadow-elegant: 0 14px 35px -18px hsl(213 24% 30% / 0.25);
+  }
+}
+
+/* إعدادات الأساس العامة */
+@layer base {
+  /* لارتفاع كامل الصفحة */
+  html, body, #root { height: 100%; }
+
+  /* ألوان التدرّج */
+  :root {
+    --page-start: #C0F1F7; /* الأزرق الفاتح */
+    --page-end:   #FEFCF8; /* أبيض دافئ شبه غير ملاحظ */
+  }
+
+  /* خلفية عامة لكل الموقع */
+  body {
+    margin: 0;
+    @apply text-foreground font-tajawal antialiased;
+    background: linear-gradient(160deg, var(--page-start), var(--page-end)) fixed;
+    background-size: cover;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  /* يدوّي: لو بغيتي تربطين الخلفية بعنصر معيّن */
+  .page-bg {
+    background: linear-gradient(160deg, var(--page-start), var(--page-end)) fixed;
+    background-size: cover;
+  }
+}
+
+/* أدوات مخصصة */
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .shadow-elegant {
+    box-shadow: var(--shadow-elegant);
+  }
+}
